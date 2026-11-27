@@ -1,0 +1,2 @@
+Little English v2.0
+Giải nén và đưa toàn bộ các file lên cùng một thư mục web HTTPS (ví dụ GitHub Pages hoặc máy chủ HTTPS). Mở URL index.html trên Safari, chọn Chia sẻ > Thêm vào màn hình chính. Mở ứng dụng khi còn mạng một lần, sau đó thử chế độ máy bay. Không mở trực tiếp ZIP trong Safari. Mã nguồn không cần backend. File HTML vẫn dùng độc lập trên máy tính. Giọng tổng hợp, hình emoji; chưa kiểm thử trên iPhone thật.
