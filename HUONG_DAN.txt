@@ -1,2 +1,1 @@
-Little English v7
-Upload toàn bộ 6 tệp lên GitHub Pages. Mở Safari qua HTTPS. Luyện nói cần sự đồng ý của phụ huynh và quyền microphone; dịch vụ trình duyệt có thể cần Internet và gửi âm thanh tới máy chủ. Không lưu bản ghi. Chỉ so khớp nội dung nhận diện, không chấm từng âm. Cài đặt phụ huynh: 4+3=7, chọn giọng và nghe thử. Giọng MP3 cũ chỉ là tùy chọn dự phòng.
+Little English v8 — 5 cấp độ. Upload toàn bộ tệp lên GitHub Pages qua HTTPS. Mở Safari và cấp quyền nhận diện giọng nói. Từ mới sử dụng giọng hệ thống; nhận diện có thể cần mạng. Không chấm âm vị. Dữ liệu tiến độ dùng khóa cũ.
