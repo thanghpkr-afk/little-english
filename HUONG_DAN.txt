@@ -1,2 +1,4 @@
-Little English v5 – Hello Kitty
-Giai nen ZIP, upload tat ca file vao thu muc goc GitHub Pages. Commit changes. Mo lai Safari khi co Internet de cap nhat cache v5. Am thanh MP3 tich hop, giong nu tong hop en-US.
+Little English v6
+Upload toàn bộ tệp vào GitHub Pages hiện có. Mở khi có Internet để cập nhật rồi thử chế độ máy bay.
+Giọng nữ tổng hợp eSpeak, không phải giọng chính thức Hello Kitty.
+Ba cấp độ: Làm quen, Khám phá, Câu ngắn. Ôn từ đã học.
