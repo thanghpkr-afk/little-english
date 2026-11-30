@@ -1,1 +1,3 @@
-Little English V11. Upload toàn bộ 6 tệp lên GitHub Pages HTTPS. Mở lại trên Safari. 6 tính năng mới: tạo khối 2.5D, cửa hàng, nấu ăn, trang trí, đổi quà, hội thoại mẫu. Microphone có thể cần Internet. Không phải AI hội thoại tự do hay mô hình 3D thật.
+Little English v12 — Kitty 3D WebGL
+Tải toàn bộ 6 tệp lên GitHub Pages. Mở Safari qua HTTPS. Vào Nuôi Hello Kitty, vuốt ngang để xoay, dùng nút +/- để đổi kích thước. Nếu WebGL không khả dụng, nhân vật SVG cũ được dùng.
+Giữ các dữ liệu học tập và thú cưng trên cùng địa chỉ web.
