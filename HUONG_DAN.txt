@@ -1,2 +1,1 @@
-Little English v10 - Nuôi Hello Kitty
-Upload toàn bộ 6 tệp lên GitHub Pages. Mở Safari qua HTTPS. Chăm sóc Kitty ở trang chủ; dữ liệu lưu trên thiết bị. Giọng đọc dùng hệ thống, nhận diện nói có thể cần mạng.
+Little English V11. Upload toàn bộ 6 tệp lên GitHub Pages HTTPS. Mở lại trên Safari. 6 tính năng mới: tạo khối 2.5D, cửa hàng, nấu ăn, trang trí, đổi quà, hội thoại mẫu. Microphone có thể cần Internet. Không phải AI hội thoại tự do hay mô hình 3D thật.
