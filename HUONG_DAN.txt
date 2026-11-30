@@ -1,1 +1,2 @@
-Little English v9 — 1268 nội dung, 5 cấp độ. Upload toàn bộ 6 tệp lên GitHub Pages. Mở bằng Safari khi có Internet để cập nhật cache. Luyện nói cần microphone và có thể cần Internet. Nội dung mới dùng giọng hệ thống; hình emoji có tính minh họa.
+Little English v10 - Nuôi Hello Kitty
+Upload toàn bộ 6 tệp lên GitHub Pages. Mở Safari qua HTTPS. Chăm sóc Kitty ở trang chủ; dữ liệu lưu trên thiết bị. Giọng đọc dùng hệ thống, nhận diện nói có thể cần mạng.
