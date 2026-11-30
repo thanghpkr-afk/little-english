@@ -1,1 +1,1 @@
-Little English v8 — 5 cấp độ. Upload toàn bộ tệp lên GitHub Pages qua HTTPS. Mở Safari và cấp quyền nhận diện giọng nói. Từ mới sử dụng giọng hệ thống; nhận diện có thể cần mạng. Không chấm âm vị. Dữ liệu tiến độ dùng khóa cũ.
+Little English v9 — 1268 nội dung, 5 cấp độ. Upload toàn bộ 6 tệp lên GitHub Pages. Mở bằng Safari khi có Internet để cập nhật cache. Luyện nói cần microphone và có thể cần Internet. Nội dung mới dùng giọng hệ thống; hình emoji có tính minh họa.
