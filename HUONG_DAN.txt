@@ -1,3 +1,2 @@
-Little English v12 — Kitty 3D WebGL
-Tải toàn bộ 6 tệp lên GitHub Pages. Mở Safari qua HTTPS. Vào Nuôi Hello Kitty, vuốt ngang để xoay, dùng nút +/- để đổi kích thước. Nếu WebGL không khả dụng, nhân vật SVG cũ được dùng.
-Giữ các dữ liệu học tập và thú cưng trên cùng địa chỉ web.
+Little English v13 – iPad & iPhone
+Giải nén và tải toàn bộ 6 tệp lên cùng repository GitHub Pages hiện tại, Commit changes. Mở Safari khi có Internet, tải lại trang. Hỗ trợ màn hình ngang/dọc và cửa sổ nhỏ. Giữ dữ liệu localStorage tại cùng địa chỉ và cùng vùng lưu trữ. Microphone tùy hỗ trợ trình duyệt; cần phụ huynh đồng ý. WebGL có dự phòng 2D.
