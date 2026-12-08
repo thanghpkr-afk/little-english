@@ -1,2 +1,1 @@
-Little English v13 – iPad & iPhone
-Giải nén và tải toàn bộ 6 tệp lên cùng repository GitHub Pages hiện tại, Commit changes. Mở Safari khi có Internet, tải lại trang. Hỗ trợ màn hình ngang/dọc và cửa sổ nhỏ. Giữ dữ liệu localStorage tại cùng địa chỉ và cùng vùng lưu trữ. Microphone tùy hỗ trợ trình duyệt; cần phụ huynh đồng ý. WebGL có dự phòng 2D.
+V14: Upload tất cả file vào thư mục gốc GitHub Pages. Mở index.html?v=14 bằng Safari. Nếu lỗi 3D, mở index.html?safe=1&v=14. Không xóa dữ liệu website nếu muốn giữ tiến độ.
