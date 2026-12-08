@@ -1,2 +1,1 @@
-V16 Kitty Dream House
-Upload toàn bộ nội dung thư mục, bao gồm assets, vào thư mục gốc GitHub Pages. Mở index.html?v=16. Nếu WebGL lỗi, mở index.html?safe=1&v=16. Hình phòng là SVG tự dựng, không lấy từ Magnific. Không xóa dữ liệu Safari nếu muốn giữ tiến độ.
+Upload 5 files to repository root. Open index.html?v=161. Room illustrations embedded in HTML; no assets folder needed. Keep old site data.
