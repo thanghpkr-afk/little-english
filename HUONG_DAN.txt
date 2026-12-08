@@ -1,2 +1,1 @@
-Little English V19
-Upload toàn bộ 6 tệp vào thư mục gốc GitHub Pages. Mở index.html?v=19. Kho mỗi món tối đa 5 phần; thử đồ không trừ sao.
+V21: Upload toàn bộ 6 file vào thư mục gốc GitHub Pages. Mở index.html?v=21. Chế độ tương thích: index.html?safe=1&v=21. Không xóa dữ liệu Safari. Giấc ngủ tăng 5% mỗi 2 giây khi màn hình đang mở. Giữ giới hạn nghỉ của phụ huynh.
