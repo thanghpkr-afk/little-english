@@ -1,1 +1,1 @@
-Upload 5 files to repository root. Open index.html?v=161. Room illustrations embedded in HTML; no assets folder needed. Keep old site data.
+V17: Upload tat ca tep vao repository goc. Mo index.html?v=17. Khong xoa du lieu Safari.
