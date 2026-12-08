@@ -1,2 +1,1 @@
-Little English v24
-Upload tất cả tệp vào repository hiện tại. Mở index.html?v=24. Chạm hoặc kéo nút chăm sóc vào Kitty. Không xóa dữ liệu Safari.
+V25 - Sửa lỗi Safari speechSynthesis. Upload toàn bộ 6 tệp lên GitHub. Mở index.html?v=25. Không xóa dữ liệu Safari.
