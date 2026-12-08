@@ -1,1 +1,2 @@
-V17: Upload tat ca tep vao repository goc. Mo index.html?v=17. Khong xoa du lieu Safari.
+Little English v18 – Dream World
+Upload toàn bộ các file vào thư mục gốc GitHub Pages. Mở index.html?v=18. Chế độ 2D: index.html?safe=1&v=18. Không xóa dữ liệu Safari.
