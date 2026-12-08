@@ -1,1 +1,2 @@
-V21: Upload toàn bộ 6 file vào thư mục gốc GitHub Pages. Mở index.html?v=21. Chế độ tương thích: index.html?safe=1&v=21. Không xóa dữ liệu Safari. Giấc ngủ tăng 5% mỗi 2 giây khi màn hình đang mở. Giữ giới hạn nghỉ của phụ huynh.
+Little English v24
+Upload tất cả tệp vào repository hiện tại. Mở index.html?v=24. Chạm hoặc kéo nút chăm sóc vào Kitty. Không xóa dữ liệu Safari.
