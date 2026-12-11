@@ -1,26 +1,23 @@
-LITTLE ENGLISH V28 - HƯỚNG DẪN CẬP NHẬT & SỬ DỤNG
+LITTLE ENGLISH V29 - HƯỚNG DẪN CẬP NHẬT & SỬ DỤNG
 ==================================================
-1. Cài đặt / Cập nhật từ V27 (Giữ nguyên 100% sao, tiến độ học và đồ của Kitty):
-   - Chỉ cần chép đè 4 tệp trong gói V28 vào kho GitHub / máy chủ (giữ nguyên rooms.js, sounds.js, icon-192.png, icon-512.png từ bản V27):
-     + index.html (bản V28)
-     + sw.js (Service Worker v28 tự dọn cache cũ)
-     + manifest.webmanifest (cấu hình PWA v28)
+1. Cài đặt / Cập nhật (Giữ nguyên 100% dữ liệu học cũ):
+   - Bản vá V29 gồm 5 tệp nhẹ đã tối ưu (giữ nguyên sounds.js, icon-192.png, icon-512.png):
+     + index.html (Khóa Nhân/Chia, hoạt cảnh 3D đi vệ sinh/tắm rửa/ngủ chân thực, tự chuyển backdrop)
+     + rooms.js (14 backdrop minh họa vector Retina sắc nét cho 6 phòng + 8 hoạt cảnh, chỉ ~48 KB)
+     + sw.js (Service Worker v29 tự dọn cache cũ)
+     + manifest.webmanifest (cấu hình PWA v29)
      + HUONG_DAN.txt
-   - Sau khi cập nhật, mở Safari vào đường dẫn: index.html?v=28 rồi tải lại trang 1 lần.
+   - Tải đè 5 tệp này lên GitHub / máy chủ, sau đó mở Safari tại: index.html?v=29
 
-2. Điểm nâng cấp nổi bật ở V28:
-   - 🔐 Khóa mật khẩu vào chơi Hello Kitty (Bảo vệ bé tập trung học):
-     + Yêu cầu mật khẩu trước khi vào "Nuôi Hello Kitty 3D" và "Sân khấu Kitty 3D".
-     + Mật khẩu mặc định ban đầu là: 1234 (bố mẹ đổi sang mật khẩu riêng trong ⚙️ Góc phụ huynh -> Khóa mật khẩu chơi cùng Hello Kitty).
-     + Tùy chọn chế độ mở khóa: 1 lượt chơi (về Trang chủ tự khóa lại), hoặc mở trong 10 / 20 / 30 phút (hết giờ tự động khóa và đưa bé về màn hình học).
-     + Có nút "🔒 Khóa & về học" ngay trong màn hình chơi và lưu kèm vào file Sao lưu JSON.
-   - 💃 Nâng cấp toàn diện động tác & tương tác Hello Kitty 3D:
-     + Hệ xương khớp 3D linh hoạt: nghiêng/gật/xoay đầu đồng bộ tai, nơ, mắt, ria, phụ kiện; má hồng ửng sáng; mắt cười cong (^ ^), chớp mắt, nháy mắt; bóng đổ co giãn khi nhảy.
-     + Hơn 18 động tác 3D mới & nâng cấp: Nhảy múa, Nhảy cao ngôi sao, Chơi ú òa, Hôn gió thả tim 3D, Cổ vũ cầm bông 3D, Cúi chào công chúa, Vươn vai tập thể dục, Vỗ tay, Xoay tròn, Hát, Chạy, Đá bóng...
-     + Chạm trực tiếp lên Kitty 3D: Chạm đầu để xoa đầu, chạm bụng để cù lét, chạm chân để bật nhảy, vuốt ngang để xoay 360°.
-     + Mục "Chơi cùng Hello Kitty" nâng cấp thành Sân khấu Kitty 3D với 12 nút động tác + Biểu diễn ngẫu nhiên; thêm thanh Biểu diễn nhanh ngay trong Dream House.
-   - 📚 Bổ sung 15 chủ đề mới (+150 từ & câu → tổng 150 chủ đề / 1.418 bài):
-     + Phân bổ đều 3 chủ đề mới cho mỗi cấp độ (Động tác của Kitty, Bữa tiệc sinh nhật, Đồ dùng lớp học, Thế giới cổ tích, Khủng long, Cắm trại, Lịch sự mỗi ngày, Cùng Kitty vận động, Cặp từ trái nghĩa, Ở trường lớp, Sức khỏe, Chăm sóc Kitty, Giới thiệu bản thân, Quán ăn & Mua sắm, Khám phá khoa học).
-     + Gắn nhãn "MỚI" và nút lọc nhanh "✨ 15 chủ đề mới V28" trên Trang chủ.
-   - ✨ Giao diện Pastel Glass V28:
-     + Thanh đầu trang kính mờ hiện đại, 2 thẻ nổi bật Dream House 3D & Sân khấu 3D kèm huy hiệu trạng thái khóa, thanh tiến độ trực tiếp trên từng chủ đề.
+2. Điểm nâng cấp nổi bật trong bản V29:
+   - Khóa bằng Phép nhân / Phép chia (× / ÷) cho cả Góc phụ huynh & Khu chơi Hello Kitty:
+     + Góc phụ huynh (⚙️) đổi từ phép cộng sang phép nhân hoặc phép chia hết ngẫu nhiên kèm bàn phím số cảm ứng lớn (không bị bàn phím iPad che).
+     + Khu chơi Hello Kitty ("Nuôi Hello Kitty 3D" & "Sân khấu Kitty 3D") mặc định BẬT sẵn khóa Nhân/Chia ngay khi mở ứng dụng để hạn chế bé vào chơi khi chưa được phép.
+     + Bố mẹ tùy chọn thời lượng mở khóa (Hỏi mỗi lần vào / 10 phút / 15 phút / 30 phút / Đến khi bấm "Khóa lại ngay") hoặc chuyển sang dùng Mã PIN riêng trong Góc phụ huynh.
+   - Hoạt cảnh Đi vệ sinh, Tắm rửa & Ngủ 3D chân thực hơn hẳn:
+     + Đi vệ sinh (toilet & flush): Dựng bồn cầu sứ 3D (có nắp hồng, két nước, nút nhấn, cuộn giấy vệ sinh) ngay trong mô hình 3D; Kitty ngồi gọn đung đưa chân, sau ~4 giây hoàn tất sẽ nhấp nháy gợi ý bấm "Xả nước" (Kitty đứng nhấn nút xả kèm xoáy nước 3D + âm thanh nước) rồi nhắc bé "Rửa tay" (chậu rửa mặt 3D + vòi nước chảy + bọt xà phòng).
+     + Tắm rửa (bath): Dựng bồn tắm sứ 3D có nước ấm, lớp bọt xà phòng quanh người, chú vịt cao su vàng 3D nổi bồng bềnh, chỏm bọt trên đầu Kitty, miếng bọt biển vàng trên tay & tia nước vòi sen từ trên xuống + tiếng bong bóng vui tai.
+     + Ngủ (sleep / ôm gấu ngủ / wake): Sửa triệt để lỗi xoay lệch, dựng giường 3D đầy đủ gối trắng kê đầu, chăn hồng đắp ngực phập phồng theo nhịp thở (có thêm gấu bông 3D khi bấm "Ôm gấu ngủ"), tự động chuyển phòng sang ban đêm trăng sao & đèn ngủ vàng ấm + nhạc ru nhẹ. Bấm "Thức dậy" phòng bật sáng bình minh và Kitty vươn vai.
+   - Bổ sung 14 Backdrop Retina full-bleed cho toàn bộ phòng & hoạt cảnh:
+     + Làm mới 100% 6 phòng Dream House (Phòng khách, Nhà bếp, Phòng tắm, Làm đẹp, Phòng ngủ, Khu vườn).
+     + Thêm 8 backdrop hoạt cảnh tự động chuyển mượt: Đi ngủ ban đêm, Tắm bồn hơi nước, Góc vệ sinh sạch sẽ, Sân khấu Kitty 3D, Sàn nhảy Disco, Sân bóng ngoài trời, Bếp nấu ăn, Cửa hàng thời trang Boutique.
