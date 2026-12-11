@@ -1,1 +1,27 @@
-V25 - Sửa lỗi Safari speechSynthesis. Upload toàn bộ 6 tệp lên GitHub. Mở index.html?v=25. Không xóa dữ liệu Safari.
+LITTLE ENGLISH V27 - HƯỚNG DẪN CẬP NHẬT & SỬ DỤNG
+==================================================
+1. Cài đặt / Cập nhật (Giữ nguyên 100% dữ liệu học từ V26):
+   - Giải nén gói Little_English_iPad_v27_Patch.zip và chép đè toàn bộ 6 tệp vào thư mục máy chủ hiện tại (cùng chỗ với icon-192.png và icon-512.png):
+     + index.html (đã tối ưu nhẹ hơn 95%, chỉ ~150 KB)
+     + rooms.js (ảnh nền phòng Dream House, tải bất đồng bộ)
+     + sounds.js (âm thanh MP3 dự phòng, tải bất đồng bộ)
+     + sw.js (Service Worker v27 tự dọn cache cũ và cập nhật offline)
+     + manifest.webmanifest (cấu hình PWA chuẩn iPadOS)
+     + HUONG_DAN.txt
+   - Mở Safari trực tiếp vào đường dẫn: index.html?v=27
+   - Nếu đang lưu ra Màn hình chính iPad, mở Safari 1 lần ở ?v=27 rồi tải lại để Service Worker tự chuyển sang bản V27.
+
+2. Điểm nâng cấp nổi bật ở V27:
+   - Hiệu năng iPad: Tách sounds.js & rooms.js + xóa CSS trùng lặp, giảm dung lượng index.html từ 3,5 MB xuống ~150 KB, mở app cực nhanh.
+   - Luyện phát âm thông minh:
+     + Chấm phát âm theo từng từ (tô xanh từ đọc rõ, cam từ cần luyện), duyệt cả 3 phương án nhận diện của Safari, thân thiện với giọng bé.
+     + Thêm nút "Nghe chậm 0.65x" tách rõ âm tiết ở màn hình Học bài, Trò chơi và Bé tập nói.
+     + Thêm tính năng "Thu & nghe lại giọng bé" có thanh sóng âm nhảy trực quan (hoạt động cả khi không có Siri/Internet).
+     + Cho phép đổi câu nếu gặp câu dài quá khó (tự lưu vào mục "Ôn từ cần nhớ").
+   - Học tập & Chơi vui hơn:
+     + Thêm mini-game "Chọn chữ" (Nghe & nhìn hình chọn đúng mặt chữ tiếng Anh).
+     + Chuỗi ngày học, mục tiêu sao mỗi ngày và hiệu ứng sao bay chúc mừng.
+     + Ô tìm nhanh trong 135 chủ đề & mục "Ôn từ cần nhớ" tự động gom từ bé hay sai.
+   - Góc phụ huynh an toàn trên PWA:
+     + Đổi cổng phụ huynh sang phép tính ngẫu nhiên dạng hộp thoại trong app (không bị lỗi prompt trên iPad).
+     + Bổ sung Sao lưu / Khôi phục tiến độ dạng file JSON.

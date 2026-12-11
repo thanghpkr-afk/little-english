@@ -1,1 +1,31 @@
-const C='little-english-v25';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./index.html','./icon-192.png','./icon-512.png','./manifest.webmanifest'])).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('little-english-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;if(e.request.mode==='navigate')e.respondWith(fetch(e.request).then(r=>{if(!r.ok)throw Error('network');return r}).catch(()=>caches.match('./index.html')));else e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})
+const C='little-english-v27';
+const CORE=['./','./index.html','./rooms.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(
+  caches.open(C).then(c=>c.addAll(CORE).then(()=>c.add('./sounds.js').catch(()=>{}))).then(()=>self.skipWaiting())
+));
+self.addEventListener('activate',e=>e.waitUntil(
+  caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('little-english-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())
+));
+self.addEventListener('fetch',e=>{
+  if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
+  if(e.request.mode==='navigate'){
+    e.respondWith(
+      fetch(e.request).then(r=>{
+        if(!r.ok)throw Error('network');
+        const copy=r.clone();
+        caches.open(C).then(c=>c.put('./index.html',copy)).catch(()=>{});
+        return r;
+      }).catch(()=>caches.match('./index.html'))
+    );
+  }else{
+    e.respondWith(
+      caches.match(e.request,{ignoreSearch:true}).then(cached=>{
+        const net=fetch(e.request).then(r=>{
+          if(r&&r.ok){const copy=r.clone();caches.open(C).then(c=>c.put(e.request,copy)).catch(()=>{})}
+          return r;
+        }).catch(()=>cached);
+        return cached||net;
+      })
+    );
+  }
+});
