@@ -1,23 +1,23 @@
-LITTLE ENGLISH V29 - HƯỚNG DẪN CẬP NHẬT & SỬ DỤNG
-==================================================
+LITTLE ENGLISH V30 - HƯỚNG DẪN CẬP NHẬT & NÂNG CẤP GIỌNG ĐỌC
+=============================================================
 1. Cài đặt / Cập nhật (Giữ nguyên 100% dữ liệu học cũ):
-   - Bản vá V29 gồm 5 tệp nhẹ đã tối ưu (giữ nguyên sounds.js, icon-192.png, icon-512.png):
-     + index.html (Khóa Nhân/Chia, hoạt cảnh 3D đi vệ sinh/tắm rửa/ngủ chân thực, tự chuyển backdrop)
-     + rooms.js (14 backdrop minh họa vector Retina sắc nét cho 6 phòng + 8 hoạt cảnh, chỉ ~48 KB)
-     + sw.js (Service Worker v29 tự dọn cache cũ)
-     + manifest.webmanifest (cấu hình PWA v29)
+   - Bản vá V30 chỉ cập nhật 4 tệp nhẹ (giữ nguyên rooms.js từ V29, sounds.js, icon-192.png, icon-512.png):
+     + index.html (Bộ đọc giọng chuẩn V30 + sửa triệt để lỗi tự đọc không phản hồi trên Safari iOS/iPadOS)
+     + sw.js (Service Worker v30 tự dọn cache cũ)
+     + manifest.webmanifest (cấu hình PWA v30)
      + HUONG_DAN.txt
-   - Tải đè 5 tệp này lên GitHub / máy chủ, sau đó mở Safari tại: index.html?v=29
+   - Tải đè 4 tệp này lên GitHub / máy chủ, sau đó mở Safari tại: index.html?v=30
 
-2. Điểm nâng cấp nổi bật trong bản V29:
-   - Khóa bằng Phép nhân / Phép chia (× / ÷) cho cả Góc phụ huynh & Khu chơi Hello Kitty:
-     + Góc phụ huynh (⚙️) đổi từ phép cộng sang phép nhân hoặc phép chia hết ngẫu nhiên kèm bàn phím số cảm ứng lớn (không bị bàn phím iPad che).
-     + Khu chơi Hello Kitty ("Nuôi Hello Kitty 3D" & "Sân khấu Kitty 3D") mặc định BẬT sẵn khóa Nhân/Chia ngay khi mở ứng dụng để hạn chế bé vào chơi khi chưa được phép.
-     + Bố mẹ tùy chọn thời lượng mở khóa (Hỏi mỗi lần vào / 10 phút / 15 phút / 30 phút / Đến khi bấm "Khóa lại ngay") hoặc chuyển sang dùng Mã PIN riêng trong Góc phụ huynh.
-   - Hoạt cảnh Đi vệ sinh, Tắm rửa & Ngủ 3D chân thực hơn hẳn:
-     + Đi vệ sinh (toilet & flush): Dựng bồn cầu sứ 3D (có nắp hồng, két nước, nút nhấn, cuộn giấy vệ sinh) ngay trong mô hình 3D; Kitty ngồi gọn đung đưa chân, sau ~4 giây hoàn tất sẽ nhấp nháy gợi ý bấm "Xả nước" (Kitty đứng nhấn nút xả kèm xoáy nước 3D + âm thanh nước) rồi nhắc bé "Rửa tay" (chậu rửa mặt 3D + vòi nước chảy + bọt xà phòng).
-     + Tắm rửa (bath): Dựng bồn tắm sứ 3D có nước ấm, lớp bọt xà phòng quanh người, chú vịt cao su vàng 3D nổi bồng bềnh, chỏm bọt trên đầu Kitty, miếng bọt biển vàng trên tay & tia nước vòi sen từ trên xuống + tiếng bong bóng vui tai.
-     + Ngủ (sleep / ôm gấu ngủ / wake): Sửa triệt để lỗi xoay lệch, dựng giường 3D đầy đủ gối trắng kê đầu, chăn hồng đắp ngực phập phồng theo nhịp thở (có thêm gấu bông 3D khi bấm "Ôm gấu ngủ"), tự động chuyển phòng sang ban đêm trăng sao & đèn ngủ vàng ấm + nhạc ru nhẹ. Bấm "Thức dậy" phòng bật sáng bình minh và Kitty vươn vai.
-   - Bổ sung 14 Backdrop Retina full-bleed cho toàn bộ phòng & hoạt cảnh:
-     + Làm mới 100% 6 phòng Dream House (Phòng khách, Nhà bếp, Phòng tắm, Làm đẹp, Phòng ngủ, Khu vườn).
-     + Thêm 8 backdrop hoạt cảnh tự động chuyển mượt: Đi ngủ ban đêm, Tắm bồn hơi nước, Góc vệ sinh sạch sẽ, Sân khấu Kitty 3D, Sàn nhảy Disco, Sân bóng ngoài trời, Bếp nấu ăn, Cửa hàng thời trang Boutique.
+2. Các lỗi tự đọc đã khắc phục triệt để ở V30:
+   - Gọi bộ đọc trực tiếp trong thao tác chạm (bỏ độ trễ setTimeout làm Safari iOS chặn âm thanh).
+   - Không gọi speechSynthesis.cancel() thừa khi máy đang rảnh (nguyên nhân phổ biến khiến Safari nuốt mất câu đọc).
+   - Giữ tham chiếu câu đọc tránh lỗi WebKit tự dọn bộ nhớ giữa chừng + tự đánh thức bộ đọc khi mở lại màn hình.
+   - Cơ chế Tự cứu lỗi (Watchdog 0,95 giây): nếu giọng iOS bị treo sau khi dùng Micro, app tự thử lại bằng giọng dự phòng rồi tự chuyển MP3 nếu cần — không bao giờ im lặng.
+   - Bổ sung tự đọc mẫu khi mở hoặc chuyển câu ở màn hình "Bé tập nói" (trước đây chưa tự đọc).
+   - Dùng chung 1 AudioContext cho hiệu ứng âm thanh để không làm nghẽn phiên âm thanh Safari.
+
+3. Nâng cấp chất lượng giọng đọc hay & chuẩn hơn:
+   - Lọc bỏ toàn bộ giọng robot / hài hước trên iOS (Albert, Eddy, Zarvox, Bubbles, Eloquence…).
+   - Tự động xếp hạng ưu tiên: Giọng Premium / Neural / Enhanced / Siri chuẩn bản xứ, giữ cao độ tự nhiên (pitch = 1.0, không bị méo tiếng).
+   - Thêm chọn vùng giọng Anh-Mỹ (en-US) / Anh-Anh (en-GB), nút Bật/Tắt Tự đọc khi chuyển bài, nhãn hiển thị chất lượng giọng đang dùng & nút "🔄 Khởi động lại bộ đọc" trong Góc phụ huynh (⚙️).
+   - Mẹo iOS miễn phí: Vào Cài đặt iPhone/iPad -> Trợ năng -> Nội dung được đọc -> Giọng nói -> Tiếng Anh -> tải "Ava (Cao cấp / Nâng cao)" hoặc "Samantha (Nâng cao)" để có giọng đọc hay như giáo viên bản xứ.
