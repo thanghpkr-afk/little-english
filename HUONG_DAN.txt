@@ -1,23 +1,20 @@
-LITTLE ENGLISH V30 - HƯỚNG DẪN CẬP NHẬT & NÂNG CẤP GIỌNG ĐỌC
-=============================================================
+LITTLE ENGLISH V31 - SỬA LỖI ÂM THANH PWA & HÌNH 3D TRÊN iPAD AIR 2 (iPadOS 15.8.8)
+===================================================================================
 1. Cài đặt / Cập nhật (Giữ nguyên 100% dữ liệu học cũ):
-   - Bản vá V30 chỉ cập nhật 4 tệp nhẹ (giữ nguyên rooms.js từ V29, sounds.js, icon-192.png, icon-512.png):
-     + index.html (Bộ đọc giọng chuẩn V30 + sửa triệt để lỗi tự đọc không phản hồi trên Safari iOS/iPadOS)
-     + sw.js (Service Worker v30 tự dọn cache cũ)
-     + manifest.webmanifest (cấu hình PWA v30)
+   - Tải đè 4 tệp trong gói V31 lên GitHub (giữ nguyên rooms.js V29, sounds.js, icon-192.png, icon-512.png):
+     + index.html (Bản vá V31: WebAudio PWA iPadOS 15 + WebGL/Canvas 3D dự phòng kép)
+     + sw.js (Service Worker v31 cache sẵn sounds.js & tự dọn cache cũ)
+     + manifest.webmanifest (cấu hình PWA v31)
      + HUONG_DAN.txt
-   - Tải đè 4 tệp này lên GitHub / máy chủ, sau đó mở Safari tại: index.html?v=30
+   - Trên iPad Air 2: Xóa biểu tượng Little English cũ ngoài Màn hình chính -> mở Safari tại index.html?v=31 -> bấm Chia sẻ -> Thêm vào MH chính.
 
-2. Các lỗi tự đọc đã khắc phục triệt để ở V30:
-   - Gọi bộ đọc trực tiếp trong thao tác chạm (bỏ độ trễ setTimeout làm Safari iOS chặn âm thanh).
-   - Không gọi speechSynthesis.cancel() thừa khi máy đang rảnh (nguyên nhân phổ biến khiến Safari nuốt mất câu đọc).
-   - Giữ tham chiếu câu đọc tránh lỗi WebKit tự dọn bộ nhớ giữa chừng + tự đánh thức bộ đọc khi mở lại màn hình.
-   - Cơ chế Tự cứu lỗi (Watchdog 0,95 giây): nếu giọng iOS bị treo sau khi dùng Micro, app tự thử lại bằng giọng dự phòng rồi tự chuyển MP3 nếu cần — không bao giờ im lặng.
-   - Bổ sung tự đọc mẫu khi mở hoặc chuyển câu ở màn hình "Bé tập nói" (trước đây chưa tự đọc).
-   - Dùng chung 1 AudioContext cho hiệu ứng âm thanh để không làm nghẽn phiên âm thanh Safari.
-
-3. Nâng cấp chất lượng giọng đọc hay & chuẩn hơn:
-   - Lọc bỏ toàn bộ giọng robot / hài hước trên iOS (Albert, Eddy, Zarvox, Bubbles, Eloquence…).
-   - Tự động xếp hạng ưu tiên: Giọng Premium / Neural / Enhanced / Siri chuẩn bản xứ, giữ cao độ tự nhiên (pitch = 1.0, không bị méo tiếng).
-   - Thêm chọn vùng giọng Anh-Mỹ (en-US) / Anh-Anh (en-GB), nút Bật/Tắt Tự đọc khi chuyển bài, nhãn hiển thị chất lượng giọng đang dùng & nút "🔄 Khởi động lại bộ đọc" trong Góc phụ huynh (⚙️).
-   - Mẹo iOS miễn phí: Vào Cài đặt iPhone/iPad -> Trợ năng -> Nội dung được đọc -> Giọng nói -> Tiếng Anh -> tải "Ava (Cao cấp / Nâng cao)" hoặc "Samantha (Nâng cao)" để có giọng đọc hay như giáo viên bản xứ.
+2. Các lỗi đặc thù trên iPad Air 2 (iPadOS 15.8.8) đã xử lý triệt để trong V31:
+   - Sửa lỗi mất âm thanh khi lưu ra Màn hình chính (Standalone PWA):
+     + Tách riêng luồng mở khóa âm thanh để không bị pause() cắt ngang tiếng vừa phát.
+     + Giải mã và phát trực tiếp sounds.js qua Web Audio API (AudioContext + decodeAudioData) — vượt qua giới hạn chặn tự động phát của iPadOS 15 PWA.
+     + Tự nhận diện chế độ App trên iPadOS <= 15 để ưu tiên âm thanh thu sẵn, đồng thời mồi trước SpeechSynthesis & tự thử lại không gán u.voice (sửa lỗi XPC sandbox của WebApp iPadOS 15).
+     + Kiểm tra trên iPad: vuốt góc trên phải mở Trung tâm điều khiển, đảm bảo biểu tượng Chuông Im lặng (đỏ gạch chéo) ĐÃ TẮT.
+   - Sửa lỗi không hiện hình 3D khi mở bằng Safari trên iPad Air 2:
+     + Sửa premultipliedAlpha:true và bỏ CSS perspective trên .petstage (sửa lỗi trình dựng Metal của Safari 15.8 làm canvas WebGL bị trong suốt/mất hình).
+     + Chủ động giải phóng WebGL context cũ bằng WEBGL_lose_context để không vượt giới hạn GPU chip A8X.
+     + Tích hợp sẵn Động cơ Canvas 3D (Z-sorting + đổ bóng khối 3D xoay 360 độ) tự động tiếp quản nếu Safari 15.8 không khởi tạo được WebGL, đảm bảo 100% có hình Kitty 3D!
