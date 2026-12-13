@@ -1,26 +1,13 @@
-LITTLE ENGLISH V32 - TRÒ CHUYỆN AI CÙNG HELLO KITTY 3D (CLOUDFLARE WORKER + GEMINI)
-===================================================================================
-1. Bộ tệp V32 gồm 5 tệp:
-   - 4 tệp tải đè lên GitHub Pages (giữ nguyên rooms.js V29, sounds.js, icon-192.png, icon-512.png):
-     + index.html (Bản V32: phòng chat Hello Kitty 3D AI + thu âm gửi Gemini + giọng AI TTS + toàn bộ sửa lỗi iPad Air 2 từ V31)
-     + sw.js (Service Worker v32)
-     + manifest.webmanifest (cấu hình PWA v32)
-     + HUONG_DAN.txt
-   - 1 tệp dán lên Cloudflare Workers (KHÔNG tải lên GitHub):
-     + cloudflare_worker.js (Proxy ẩn Gemini API Key, hỗ trợ /health, /chat âm thanh/chữ, và tự đóng gói WAV cho giọng AI trên iPadOS 15.8)
+LITTLE ENGLISH V33 - SỬA TRIỆT ĐỂ LỖI GEMINI 404 & CHẾ ĐỘ TRÒ CHUYỆN TRỰC TIẾP (LIVE)
+======================================================================================
+1. Sửa lỗi "Gemini trả mã lỗi 404" (dành cho kho GitHub kitty-worker):
+   - Tải đè 2 tệp worker.js và wrangler.json lên kho riêng tư kitty-worker trên GitHub -> bấm Commit changes.
+   - Cloudflare Workers sẽ tự động build lại trong ~30 giây.
+   - Bản worker.js V33 tự nhận diện khóa mới dạng AQ.Ab8RN6... (Vertex AI Express Mode) lẫn khóa AIza..., tự động chọn tuyến & model khả dụng nhất không còn lỗi 404.
 
-2. Hướng dẫn triển khai Cloudflare Worker (miễn phí, ~3 phút):
-   Bước 1: Lấy Gemini API Key miễn phí tại https://aistudio.google.com/apikey -> bấm "Create API key" và sao chép.
-   Bước 2: Vào https://dash.cloudflare.com -> menu trái chọn "Workers & Pages" -> bấm "Create" -> "Create Worker".
-   Bước 3: Đặt tên (VD: little-english-kitty) -> bấm "Deploy".
-   Bước 4: Bấm "Edit code" -> xóa toàn bộ mã mặc định -> dán nội dung tệp cloudflare_worker.js -> bấm "Deploy" (góc trên phải).
-   Bước 5: Quay lại trang quản lý Worker -> chọn tab "Settings" -> "Variables and Secrets" -> bấm "Add":
-           - Type: Secret | Variable name: GEMINI_API_KEY | Value: <dán Gemini API Key> -> Save.
-           - (Tùy chọn) Thêm Secret tên APP_TOKEN (VD: kitty2026) để tránh người lạ dùng ké Worker.
-   Bước 6: Sao chép đường dẫn Worker (dạng https://little-english-kitty.<ten>.workers.dev).
-
-3. Kết nối trong Little English V32 trên iPad:
-   - Mở trang với đuôi ?v=32 (xóa biểu tượng cũ ngoài MH chính rồi thêm lại nếu dùng dạng App).
-   - Vào ⚙️ Góc phụ huynh -> mục "🤖 Trò chuyện AI cùng Hello Kitty" -> dán Worker URL (và APP_TOKEN nếu có).
-   - Mẹo cho iPad Air 2 (iPadOS 15.8.8) khi mở dạng Ứng dụng MH chính: chọn "Giọng đọc câu trả lời AI" là "✨ Giọng AI tự nhiên (Gemini TTS)" để phát thẳng WAV qua Web Audio API, đảm bảo luôn có tiếng rõ và truyền cảm.
-   - Bấm "🔌 Kiểm tra kết nối Worker" -> thấy báo "✅ Kết nối thành công" là bé có thể bấm "🤖 Nói chuyện Kitty AI" ngay!
+2. Nâng cấp chế độ Trò chuyện trực tiếp rảnh tay như Gemini Live (dành cho kho Little English):
+   - Tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) lên kho GitHub Pages Little English.
+   - Mở lại trên Safari/iPad với đuôi ?v=33.
+   - Vào "🤖 Nói chuyện Kitty AI" -> bấm nút xanh "🟢 Trò chuyện trực tiếp (Live)":
+     + Bé chỉ cần bấm 1 lần, nói tự nhiên, dừng ~1 giây ứng dụng tự gửi cho Kitty AI.
+     + Kitty 3D trả lời + biểu diễn cảm xúc, đọc xong tự bật micro nghe tiếp lượt kế tiếp như Gemini Live!
