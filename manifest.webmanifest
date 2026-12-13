@@ -1,10 +1,10 @@
 {
   "id": "./little-english-pwa",
-  "name": "Little English Hello Kitty v33",
+  "name": "Little English Hello Kitty v34",
   "short_name": "Little English",
-  "description": "Phần mềm học tiếng Anh 150 chủ đề, trò chuyện trực tiếp Live rảnh tay cùng Hello Kitty 3D qua Cloudflare Worker + Gemini.",
+  "description": "Phần mềm học tiếng Anh 150 chủ đề, gia sư song ngữ Anh – Việt Hello Kitty 3D chỉnh phát âm, gợi nói tiếng Anh và khen thưởng sao.",
   "lang": "vi",
-  "start_url": "./index.html?v=33",
+  "start_url": "./index.html?v=34",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fff0f6",

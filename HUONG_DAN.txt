@@ -1,13 +1,13 @@
-LITTLE ENGLISH V33 - SỬA TRIỆT ĐỂ LỖI GEMINI 404 & CHẾ ĐỘ TRÒ CHUYỆN TRỰC TIẾP (LIVE)
-======================================================================================
-1. Sửa lỗi "Gemini trả mã lỗi 404" (dành cho kho GitHub kitty-worker):
-   - Tải đè 2 tệp worker.js và wrangler.json lên kho riêng tư kitty-worker trên GitHub -> bấm Commit changes.
-   - Cloudflare Workers sẽ tự động build lại trong ~30 giây.
-   - Bản worker.js V33 tự nhận diện khóa mới dạng AQ.Ab8RN6... (Vertex AI Express Mode) lẫn khóa AIza..., tự động chọn tuyến & model khả dụng nhất không còn lỗi 404.
+LITTLE ENGLISH V34 - GIA SƯ SONG NGỮ ANH - VIỆT & CHỈNH PHÁT ÂM HELLO KITTY 3D
+==============================================================================
+1. Điểm mới trong bản V34:
+   - Nói chuyện song ngữ Anh + Việt: Kitty tự động đọc cả câu tiếng Anh chuẩn lẫn lời khen / lời giải thích / gợi ý bằng tiếng Việt (hoạt động cả ở chế độ Siêu nhanh trên iPad lẫn chế độ Giọng AI tự nhiên).
+   - Nghe và chỉ bé sửa phát âm sai: Khi bé nói có từ chưa rõ âm cuối hoặc lệch âm, Kitty 3D hiện thẻ vàng "🎯 Mẹo chỉnh phát âm" và đọc bằng tiếng Việt cách đặt miệng/bật âm để bé nói lại ngay.
+   - Gợi bé nói bằng tiếng Anh: Nếu bé nói tiếng Việt hoặc cần gợi ý, Kitty tạo thẻ "🎯 Bé thử nói lại bằng tiếng Anh" kèm nút Nghe mẫu & Nghe chậm (0.66x).
+   - Động viên & thưởng sao: Khi bé nói tiếng Anh đúng, Kitty 3D nhảy múa cổ vũ, tung pháo giấy và cộng ngay +1 ⭐ vào kho sao học tập.
+   - Sửa hiển thị iPad: Hàng nút xoay 3D gọn 1 dòng không rớt nút "-", giữ đủ đồ nội thất dự phòng khi chưa tải nền phòng.
 
-2. Nâng cấp chế độ Trò chuyện trực tiếp rảnh tay như Gemini Live (dành cho kho Little English):
-   - Tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) lên kho GitHub Pages Little English.
-   - Mở lại trên Safari/iPad với đuôi ?v=33.
-   - Vào "🤖 Nói chuyện Kitty AI" -> bấm nút xanh "🟢 Trò chuyện trực tiếp (Live)":
-     + Bé chỉ cần bấm 1 lần, nói tự nhiên, dừng ~1 giây ứng dụng tự gửi cho Kitty AI.
-     + Kitty 3D trả lời + biểu diễn cảm xúc, đọc xong tự bật micro nghe tiếp lượt kế tiếp như Gemini Live!
+2. Cách cập nhật nhanh (giữ nguyên toàn bộ sao & Worker URL đã cài):
+   - Kho riêng tư kitty-worker trên GitHub: tải đè tệp worker.js (và wrangler.json) -> Commit changes (Cloudflare tự build sau ~30 giây).
+   - Kho GitHub Pages Little English: tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) -> Commit changes.
+   - Trên iPad: mở lại đường dẫn có đuôi ?v=34 (không có ?safe=1) là dùng ngay!
