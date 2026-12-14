@@ -1,10 +1,10 @@
 {
   "id": "./little-english-pwa",
-  "name": "Little English 3D Studio v36",
+  "name": "Little English Complete AI v37",
   "short_name": "Little English",
-  "description": "Phần mềm học tiếng Anh 150 chủ đề, đồ họa 3D Studio mượt mà trên PC & iPad và Lớp học AI cùng Cô giáo Kitty 3D.",
+  "description": "Phần mềm học tiếng Anh 150 chủ đề, Cô giáo AI gắn bài & Camera Show-and-Tell, Phonics, Nhiệm vụ 5 phút, 3D Lip-Sync & Đồng bộ QR.",
   "lang": "vi",
-  "start_url": "./index.html?v=36",
+  "start_url": "./index.html?v=37",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fff0f6",

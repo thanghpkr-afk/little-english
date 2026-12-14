@@ -1,20 +1,30 @@
-LITTLE ENGLISH V36 - NÂNG CẤP ĐỒ HỌA 3D STUDIO & SỬA LỖI MÁY TÍNH KHÔNG CÓ ĐỘNG TÁC
-====================================================================================
-1. Nguyên nhân máy tính không có động tác trước đây & cách V36 đã sửa:
-   - Trên Windows 10/11 (đặc biệt khi tắt hiệu ứng hoạt ảnh Windows hoặc dùng Remote Desktop),
-     trình duyệt báo chế độ "prefers-reduced-motion: reduce", khiến bản cũ khóa toàn bộ động tác 3D & 2D.
-   - Bản V36 bổ sung chế độ "Hiệu ứng chuyển động: Luôn bật mượt" mặc định, sửa vòng lặp 60fps
-     và thêm chuyển tiếp tư thế mềm mại (Pose Lerp) để Kitty cử động mượt trên mọi máy tính & iPad.
+LITTLE ENGLISH V37 - TRỌN BỘ NÂNG CẤP 4 GÓI (A + B + C + D)
+==============================================================================
+1. GÓI A — Cô giáo AI gắn bài học & Camera Show-and-Tell:
+   - Nút "💬 Luyện chủ đề với Cô Kitty" ngay trong từng bài học (AI tự bám sát từ vựng vừa học).
+   - AI tự nhớ tối đa 6 từ bé hay đọc sai (hardWords) để lồng ghép ôn lại tự nhiên.
+   - Nút "📸 Chụp / Chọn ảnh hỏi Cô" trong phòng chat AI: chụp đồ vật thật, trái cây hay trang vở
+     để Cô Kitty gọi tên tiếng Anh, đặt câu mẫu và rủ bé đọc theo.
+   - "📊 Báo cáo phát âm & ngữ pháp 7 ngày qua" trong ⚙️ Góc phụ huynh.
 
-2. Nâng cấp đồ họa 3D Studio V36:
-   - Ánh sáng 3 nguồn Studio (Key + Fill + viền sáng Fresnel Rim Light + độ bóng Specular).
-   - Lưới 3D mịn hơn (34x42), bổ sung đuôi nhỏ vẫy theo nhịp, cổ áo ren trắng, giày búp bê đồng màu,
-     mắt 2 chấm sáng long lanh, hiệu ứng liếc nhìn theo con trỏ chuột trên máy tính.
-   - Thêm động tác mới "👩‍🏫 Cô giáo giảng bài" (cầm que chỉ sao vàng & sách mở, hạt lấp lánh 3D).
-   - Giữ nguyên 100% tính năng Cô giáo AI V35, 150 chủ đề, URL Vercel & toàn bộ sao đã học.
+2. GÓI B — Nhiệm vụ 5 phút mỗi ngày + Phonics + 2 Mini-game mới:
+   - Thẻ "🎯 Nhiệm vụ 5 phút hôm nay" trên trang chủ (3 bước -> Mở rương thưởng +5 ⭐).
+   - Khu vực "🔤 Ghép âm Phonics" gồm 12 nhóm vần / 48 từ, bấm nghe từng mảnh âm & đố vui Phonics.
+   - 2 Mini-game rèn mặt chữ: "🧩 Xếp chữ cái" & "🧱 Ghép từ thành câu".
 
-3. Cách cập nhật:
-   - Giải nén Little_English_iPad_v36_3D_Graphics.zip -> tải đè 4 tệp
-     (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) lên kho GitHub Pages Little English
-     -> Commit changes (không cần sửa kho kitty-worker / Vercel).
-   - Mở lại trên máy tính (Ctrl+F5) hoặc iPad kèm đuôi ?v=36.
+3. GÓI C — Đồ họa 3D Lip-Sync + Ngày/Đêm + Thử thách nghe hiểu chăm Kitty:
+   - Miệng 3D nhép theo âm lượng giọng nói thực tế (Audio Lip-Sync).
+   - 3 biểu cảm mắt mới: Mắt sao lấp lánh khi khen, Tư thế suy nghĩ có bong bóng khi chờ AI,
+     và Mắt lim dim buồn ngủ khi năng lượng Kitty thấp.
+   - Ánh sáng Sáng / Chiều hoàng hôn / Đêm sao tự động theo giờ thật (có nút đổi tay ở góc phòng).
+   - Chế độ "🎧 Thử thách nghe (x2 ⭐)" trong Dream House: nghe tiếng Anh rồi kéo đúng vật dụng.
+
+4. GÓI D — Đồng bộ iPad <-> Máy tính bằng Mã QR & Mã 1 chạm:
+   - Mở ⚙️ Góc phụ huynh -> Quét mã QR trực tiếp bằng Camera iPad/iPhone (chạy 100% offline)
+     hoặc sao chép Mã đồng bộ đầy đủ (LE37:...) dán sang thiết bị kia.
+
+5. CÁCH CẬP NHẬT:
+   - Kho GitHub kitty-worker (Vercel): tải đè api/proxy.js (từ kitty-vercel-proxy-v37.zip) -> Commit.
+   - Kho GitHub Pages Little English: tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt)
+     từ Little_English_iPad_v37_Complete.zip -> Commit.
+   - Mở trang trên PC (Ctrl+F5) và iPad kèm đuôi ?v=37.
