@@ -1,20 +1,20 @@
-LITTLE ENGLISH V35 - NÂNG CẤP CÔ GIÁO TIẾNG ANH AI THỰC THỤ (VERCEL SINGAPORE)
-==============================================================================
-1. Điểm mới trong bản V35:
-   - Nâng cấp trí tuệ Cô giáo Kitty (api/proxy.js): Trả lời mọi câu hỏi của bé về từ vựng,
-     dịch câu, ngữ pháp đơn giản, đánh vần, sửa phát âm chi tiết và nhớ mạch 12 lượt nói liên tiếp.
-   - 5 chế độ lớp học ngay trên màn hình chat:
-     + 💬 Hỏi đáp & Giao tiếp (hỏi bất cứ câu gì bằng tiếng Việt hoặc tiếng Anh)
-     + 🗣️ Luyện phát âm (chỉnh kỹ từng âm cuối, trọng âm)
-     + 🎭 Đóng vai giao tiếp (đi mua kem, đi học, gặp bạn mới...)
-     + 🎲 Đố vui từ vựng (đố câu ngắn kiếm sao)
-     + 📖 Kể chuyện song ngữ (kể từng đoạn và hỏi bé tương tác)
-   - Khung "📖 Ghi nhớ bài học" tóm tắt quy tắc/từ mới ngay trong tin nhắn.
-   - Bộ đếm "📊 Hôm nay: X lượt nói" giúp bố mẹ theo dõi số lượt giao tiếp mỗi ngày.
+LITTLE ENGLISH V36 - NÂNG CẤP ĐỒ HỌA 3D STUDIO & SỬA LỖI MÁY TÍNH KHÔNG CÓ ĐỘNG TÁC
+====================================================================================
+1. Nguyên nhân máy tính không có động tác trước đây & cách V36 đã sửa:
+   - Trên Windows 10/11 (đặc biệt khi tắt hiệu ứng hoạt ảnh Windows hoặc dùng Remote Desktop),
+     trình duyệt báo chế độ "prefers-reduced-motion: reduce", khiến bản cũ khóa toàn bộ động tác 3D & 2D.
+   - Bản V36 bổ sung chế độ "Hiệu ứng chuyển động: Luôn bật mượt" mặc định, sửa vòng lặp 60fps
+     và thêm chuyển tiếp tư thế mềm mại (Pose Lerp) để Kitty cử động mượt trên mọi máy tính & iPad.
 
-2. Cách cập nhật:
-   - Kho GitHub kitty-worker (Vercel): tải đè tệp api/proxy.js (từ kitty-vercel-proxy-v35.zip)
-     -> Commit changes -> Vercel tự build lại trong ~30 giây.
-   - Kho GitHub Pages Little English: giải nén Little_English_iPad_v35_Teacher_AI.zip
-     và tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) -> Commit changes.
-   - Trên iPad: mở lại trang với đuôi ?v=35 (không cần nhập lại URL hay API Key).
+2. Nâng cấp đồ họa 3D Studio V36:
+   - Ánh sáng 3 nguồn Studio (Key + Fill + viền sáng Fresnel Rim Light + độ bóng Specular).
+   - Lưới 3D mịn hơn (34x42), bổ sung đuôi nhỏ vẫy theo nhịp, cổ áo ren trắng, giày búp bê đồng màu,
+     mắt 2 chấm sáng long lanh, hiệu ứng liếc nhìn theo con trỏ chuột trên máy tính.
+   - Thêm động tác mới "👩‍🏫 Cô giáo giảng bài" (cầm que chỉ sao vàng & sách mở, hạt lấp lánh 3D).
+   - Giữ nguyên 100% tính năng Cô giáo AI V35, 150 chủ đề, URL Vercel & toàn bộ sao đã học.
+
+3. Cách cập nhật:
+   - Giải nén Little_English_iPad_v36_3D_Graphics.zip -> tải đè 4 tệp
+     (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) lên kho GitHub Pages Little English
+     -> Commit changes (không cần sửa kho kitty-worker / Vercel).
+   - Mở lại trên máy tính (Ctrl+F5) hoặc iPad kèm đuôi ?v=36.

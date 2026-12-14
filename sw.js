@@ -1,4 +1,4 @@
-const C='little-english-v35';
+const C='little-english-v36';
 const CORE=['./','./index.html','./rooms.js','./sounds.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(
   caches.open(C).then(c=>Promise.all(CORE.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting())
