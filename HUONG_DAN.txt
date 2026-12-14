@@ -1,13 +1,20 @@
-LITTLE ENGLISH V34 - GIA SƯ SONG NGỮ ANH - VIỆT & CHỈNH PHÁT ÂM HELLO KITTY 3D
+LITTLE ENGLISH V35 - NÂNG CẤP CÔ GIÁO TIẾNG ANH AI THỰC THỤ (VERCEL SINGAPORE)
 ==============================================================================
-1. Điểm mới trong bản V34:
-   - Nói chuyện song ngữ Anh + Việt: Kitty tự động đọc cả câu tiếng Anh chuẩn lẫn lời khen / lời giải thích / gợi ý bằng tiếng Việt (hoạt động cả ở chế độ Siêu nhanh trên iPad lẫn chế độ Giọng AI tự nhiên).
-   - Nghe và chỉ bé sửa phát âm sai: Khi bé nói có từ chưa rõ âm cuối hoặc lệch âm, Kitty 3D hiện thẻ vàng "🎯 Mẹo chỉnh phát âm" và đọc bằng tiếng Việt cách đặt miệng/bật âm để bé nói lại ngay.
-   - Gợi bé nói bằng tiếng Anh: Nếu bé nói tiếng Việt hoặc cần gợi ý, Kitty tạo thẻ "🎯 Bé thử nói lại bằng tiếng Anh" kèm nút Nghe mẫu & Nghe chậm (0.66x).
-   - Động viên & thưởng sao: Khi bé nói tiếng Anh đúng, Kitty 3D nhảy múa cổ vũ, tung pháo giấy và cộng ngay +1 ⭐ vào kho sao học tập.
-   - Sửa hiển thị iPad: Hàng nút xoay 3D gọn 1 dòng không rớt nút "-", giữ đủ đồ nội thất dự phòng khi chưa tải nền phòng.
+1. Điểm mới trong bản V35:
+   - Nâng cấp trí tuệ Cô giáo Kitty (api/proxy.js): Trả lời mọi câu hỏi của bé về từ vựng,
+     dịch câu, ngữ pháp đơn giản, đánh vần, sửa phát âm chi tiết và nhớ mạch 12 lượt nói liên tiếp.
+   - 5 chế độ lớp học ngay trên màn hình chat:
+     + 💬 Hỏi đáp & Giao tiếp (hỏi bất cứ câu gì bằng tiếng Việt hoặc tiếng Anh)
+     + 🗣️ Luyện phát âm (chỉnh kỹ từng âm cuối, trọng âm)
+     + 🎭 Đóng vai giao tiếp (đi mua kem, đi học, gặp bạn mới...)
+     + 🎲 Đố vui từ vựng (đố câu ngắn kiếm sao)
+     + 📖 Kể chuyện song ngữ (kể từng đoạn và hỏi bé tương tác)
+   - Khung "📖 Ghi nhớ bài học" tóm tắt quy tắc/từ mới ngay trong tin nhắn.
+   - Bộ đếm "📊 Hôm nay: X lượt nói" giúp bố mẹ theo dõi số lượt giao tiếp mỗi ngày.
 
-2. Cách cập nhật nhanh (giữ nguyên toàn bộ sao & Worker URL đã cài):
-   - Kho riêng tư kitty-worker trên GitHub: tải đè tệp worker.js (và wrangler.json) -> Commit changes (Cloudflare tự build sau ~30 giây).
-   - Kho GitHub Pages Little English: tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) -> Commit changes.
-   - Trên iPad: mở lại đường dẫn có đuôi ?v=34 (không có ?safe=1) là dùng ngay!
+2. Cách cập nhật:
+   - Kho GitHub kitty-worker (Vercel): tải đè tệp api/proxy.js (từ kitty-vercel-proxy-v35.zip)
+     -> Commit changes -> Vercel tự build lại trong ~30 giây.
+   - Kho GitHub Pages Little English: giải nén Little_English_iPad_v35_Teacher_AI.zip
+     và tải đè 4 tệp (index.html, sw.js, manifest.webmanifest, HUONG_DAN.txt) -> Commit changes.
+   - Trên iPad: mở lại trang với đuôi ?v=35 (không cần nhập lại URL hay API Key).
